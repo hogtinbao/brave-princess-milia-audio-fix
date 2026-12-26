@@ -1,6 +1,7 @@
 # Brave Princess Milia 音频修复（耳机无声）
 
-> 📜 使用前请阅读 [`LICENSE`](LICENSE) 与 [`DISCLAIMER.md`](DISCLAIMER.md)。下载或使用即视为同意。
+> 📜 使用前请阅读 [`LICENSE`](LICENSE)（限制性许可 Restricted License (source-available) + NO CLAUDE）与 [`DISCLAIMER.md`](DISCLAIMER.md)。下载或使用即视为同意。
+> 🚫 **NO CLAUDE**：Anthropic 及其 Claude / Claude Code 不获任何授权，禁止访问、抓取、训练、评测、蒸馏或以上下文方式使用本项目。
 
 适用：**Steam 版 Brave Princess Milia**（appid `1828950`，主程序 `Game.exe`，RPG Maker VX Ace / RGSS3 引擎）。
 
